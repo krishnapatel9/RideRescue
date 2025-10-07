@@ -80,17 +80,3 @@ The app will be available at `http://localhost:3000`.
 
 ---
 
-## 👨‍💻 Author
-
-**Hem Varia**
-[GitHub Profile](https://github.com/hemvaria)
-[Portfolio / Contact](#)
-
----
-
-## ⭐️ Contribute
-
-If you'd like to contribute to Ride Rescue, feel free to fork the repository, submit issues, or open pull requests.
-
-
-```
